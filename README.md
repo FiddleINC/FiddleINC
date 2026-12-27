@@ -1,4 +1,4 @@
-# Hi, I'm Prachurjya Biswas.
+[![Prachurjya Biswas — PB. | Curiosity → Clarity → Impact](assets/pb-profile-banner.svg)](https://prachurjya.xyz/)
 
 **AI product manager · engineer · builder**
 
@@ -17,4 +17,4 @@ I'm a Senior Product Manager at LexisNexis, previously an engineer at PlayStatio
 
 Tropis and Trio Tapenade are independent experiments in progress. More about my projects, journey and ideas on my portfolio.
 
-**[Portfolio ↗](https://prachurjya.xyz/)** · [LinkedIn](https://www.linkedin.com/in/prachurjyab/) · [Get in touch](mailto:hello@prachurjya.xyz)
+**[Portfolio ↗](https://prachurjya.xyz/)** · [LinkedIn](https://www.linkedin.com/in/prachurjyab/) · [Book a conversation](https://prachurjya.xyz/meet) · [Get in touch](mailto:hello@prachurjya.xyz)
