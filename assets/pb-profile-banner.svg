@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title description">
+<title id="title">Prachurjya Biswas — PB.</title>
+<desc id="description">Curiosity, clarity, impact. Product, technology, social impact.</desc>
+<rect width="1200" height="250" rx="14" fill="#0E1324"/>
+<circle cx="1242" cy="125" r="189" fill="none" stroke="#283552" stroke-width="2"/>
+<g transform="translate(64 174) scale(0.13 -0.13)" fill="#f5f4ed" fill-rule="evenodd"><path d="M0 0V710H275Q540 710 540 484Q540 256 275 256H130V0Z M130 369H269Q406 369 406 484Q406 597 269 597H130Z"/><path transform="translate(494 0)" d="M80 0V710H346Q476 710 543.5 664.0Q611 618 611 518Q611 473 592.5 439.5Q574 406 538.5 387.0Q503 368 453 366L452 368Q543 365 592.0 318.5Q641 272 641 195Q641 97 573.5 48.5Q506 0 382 0ZM210 110H376Q437 110 472.5 135.0Q508 160 508 209Q508 258 473.0 284.0Q438 310 376 310H210ZM210 412H342Q406 412 442.0 436.0Q478 460 478 506Q478 554 443.0 577.0Q408 600 342 600H210Z"/><path fill="#96acff" d="M1167 0v140h146V0Z"/></g>
+<path d="M277 64V186" stroke="#364362" stroke-width="2"/>
+<g font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" fill="#F5F4ED">
+<text x="322" y="106" font-size="46" font-weight="700" letter-spacing="-0.8">Prachurjya Biswas</text>
+<text x="323" y="156" font-size="25" font-weight="500">Curiosity <tspan fill="#96ACFF">→</tspan> Clarity <tspan fill="#96ACFF">→</tspan> Impact</text>
+<text x="323" y="193" font-size="16" letter-spacing="2.1" fill="#B5BDCF">PRODUCT · TECHNOLOGY · SOCIAL IMPACT</text>
+</g>
+</svg>
